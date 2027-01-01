@@ -33,7 +33,7 @@ Responsive UI for web and mobile
 
 🖼️ Screenshots
 # Homepage
-![image alt](https://github.com/Apoorv20031/E-Commerce-Website/blob/14c12b7a17e971e8a2abda82540f2cb57078e1d6/screencapture-threadheaven-infinityfree-me-2027-01-01-12_19_26.png.jpg)
+![image alt](https://github.com/Apoorv20031/E-Commerce-Website/blob/1c779387d872985f045c227747b5ff85dd9bd81f/shophome.png)
 # Registration Page
 ![image alt](https://github.com/Apoorv20031/E-Commerce-Website/blob/f221bd11982435397554773c4d3c3c1992f78a6a/pic2.png.jpg)
 # Login Page
