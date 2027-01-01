@@ -33,7 +33,7 @@ Responsive UI for web and mobile
 
 🖼️ Screenshots
 # Homepage
-![image alt](https://github.com/Apoorv20031/E-Commerce-Website/blob/f221bd11982435397554773c4d3c3c1992f78a6a/pic1.png.jpg)
+![image alt]()
 # Registration Page
 ![image alt](https://github.com/Apoorv20031/E-Commerce-Website/blob/f221bd11982435397554773c4d3c3c1992f78a6a/pic2.png.jpg)
 # Login Page
